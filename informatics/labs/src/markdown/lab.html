@@ -1,0 +1,153 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Читательский дневник</title><style>body{max-width:800px;margin:2em auto;padding:0 12px}table{border-collapse:collapse}td,th{border:1px solid;padding:5px 12px}img{max-width:100%}</style><body><h1 id="лабораторная-работа-8.-основы-языка-разметки-markdown">Лабораторная работа № 8. Основы языка разметки Markdown</h1>
+
+<h2 id="борисова-кира-егоровна-группа-фм-12-26">Борисова Кира Егоровна, группа озФМ-12-26</h2>
+
+<h2 id="читательский-дневник">Читательский дневник</h2>
+
+<p>Я решила проверить, сколько страниц успеваю прочесть за <strong>полчаса</strong>. На этой неделе читала <em>«Капитанскую дочку»</em>. В пятницу я остановилась на странице <del>70</del> 72. Это был <strong><em>самый длинный сеанс</em></strong> за неделю.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+
+<p>Чтобы найти число страниц за минуту, я делю количество страниц на время чтения. Формула получается <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>n</mi><mi>/</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">r = n / t</annotation></semantics></math>. Для понедельника в Python достаточно написать <code>18 / 30</code>.</p>
+
+<h2 id="что-я-отмечаю-в-дневнике">Что я отмечаю в дневнике</h2>
+
+<ul>
+
+<li>Дату</li>
+
+<li>Название книги</li>
+
+<li>Номер последней страницы</li>
+
+<li>Время чтения</li>
+
+</ul>
+
+<h2 id="как-я-веду-записи">Как я веду записи</h2>
+
+<ol type="1">
+
+<li>Ставлю таймер.</li>
+
+<li>Читаю до конца главы.</li>
+
+<li>Делаю две пометки.
+
+<ul>
+
+<li>На какой странице остановилась</li>
+
+<li>Какой эпизод запомнился</li>
+
+</ul></li>
+
+<li>Подсчитываю прочитанные страницы.</li>
+
+<li>В конце недели складываю результаты.</li>
+
+</ol>
+
+<blockquote>
+
+<p>Мне проще вспомнить главу по одному поступку героя, чем по её номеру.</p>
+
+</blockquote>
+
+<h2 id="таблица-и-разделители">Таблица и разделители</h2>
+
+<hr />
+
+<table>
+
+<thead>
+
+<tr>
+
+<th style="text-align: left;">День</th>
+
+<th style="text-align: right;">Прочитано страниц</th>
+
+<th style="text-align: right;">Время, мин</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td style="text-align: left;">Понедельник</td>
+
+<td style="text-align: right;">18</td>
+
+<td style="text-align: right;">30</td>
+
+</tr>
+
+<tr>
+
+<td style="text-align: left;">Среда</td>
+
+<td style="text-align: right;">24</td>
+
+<td style="text-align: right;">40</td>
+
+</tr>
+
+<tr>
+
+<td style="text-align: left;">Пятница</td>
+
+<td style="text-align: right;">30</td>
+
+<td style="text-align: right;">50</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<hr />
+
+<h2 id="ссылки-и-изображения">Ссылки и изображения</h2>
+
+<p><a href="https://ru.wikisource.org/">Викитека</a> и <a href="https://rusneb.ru/">Национальная электронная библиотека</a></p>
+
+<p><a href="week.html">Мои подсчёты за неделю</a></p>
+
+<figure>
+
+<img src="data:image/png;base64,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" alt="Сколько страниц я прочитала по дням" />
+
+<figcaption aria-hidden="true">Сколько страниц я прочитала по дням</figcaption>
+
+</figure>
+
+<h2 id="планы-на-неделю">Планы на неделю</h2>
+
+<ul class="task-list">
+
+<li><label><input type="checkbox" checked="" />Заполнить дневник за три дня</label></li>
+
+<li><label><input type="checkbox" />Выписать любимый эпизод</label></li>
+
+</ul>
+
+<p>📖 Выписать любимый эпизод — моя следующая задача.</p>
+
+<p>Работу выполнила: Кира Борисова</p>
+
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+
+<hr />
+
+<ol>
+
+<li id="fn1"><p>Читать я начала с первой страницы текста.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+
+</ol>
+
+</section>
+
+</body></html>
