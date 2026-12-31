@@ -21,3 +21,10 @@ v = [float(c['I'+str(i)]) for i in range(14,18)]
 for row in '5678':
     assert abs(sum(float(c[col+row])*t for col,t in zip('CDEF',v))-float(c['G'+row])) < 1e-9
 print('Решение проверено подстановкой')
+
+from math import cos, sin, isclose
+for row in range(5, 26):
+    x = float(b['B'+str(row)])
+    y = float(b['C'+str(row)])
+    assert isclose(y, 5*(1+cos(x))*sin(10*x), abs_tol=1e-7)
+print('Значения функции проверены на первой сетке')
