@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.idea/
+.vscode/
+*.exe
+~$*
+*.zip
+*.rar
+*.7z
+.DS_Store
